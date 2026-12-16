@@ -98,21 +98,3 @@ Aplicamos `shap.TreeExplainer` sobre uma amostra estratificada do teste (**todas
 
 ---
 
-## 📁 Estrutura do Repositório
-
-```text
-deteccao-fraude-cartao-credito/
-├── notebooks/
-│   └── 01_deteccao_fraude_cartao.ipynb   # Notebook executado com todas as tabelas e curvas salvas
-├── src/
-│   ├── __init__.py
-│   └── fraud_pipeline.py                 # Versão modular em script Python (CLI)
-├── tests/
-│   └── test_pipeline.py                  # Testes unitários do pipeline
-├── pyproject.toml                        # Configuração do pytest (pythonpath)
-├── requirements.txt                      # Dependências Python do projeto
-├── .gitignore
-└── README.md
-```
-
----
