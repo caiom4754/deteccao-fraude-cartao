@@ -116,29 +116,3 @@ deteccao-fraude-cartao-credito/
 ```
 
 ---
-
-## ⚙️ Como Executar
-
-### Opção A — Localmente (Python 3.10+)
-
-```bash
-python -m venv .venv
-# Windows (PowerShell):
-.venv\Scripts\Activate.ps1
-# Linux/macOS:
-source .venv/bin/activate
-
-pip install -r requirements.txt
-pytest -v
-jupyter lab notebooks/01_deteccao_fraude_cartao.ipynb
-```
-
-Ou execute a versão modular em linha de comando:
-
-```bash
-python -m src.fraud_pipeline
-```
-
-### Opção B — Google Colab
-
-Suba o arquivo [`notebooks/01_deteccao_fraude_cartao.ipynb`](notebooks/01_deteccao_fraude_cartao.ipynb) no [Google Colab](https://colab.research.google.com/) e execute todas as células: o dataset é lido automaticamente pelo link público (`https://storage.googleapis.com/download.tensorflow.org/data/creditcard.csv`).
